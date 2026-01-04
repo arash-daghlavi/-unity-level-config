@@ -1,0 +1,571 @@
+{
+    "manualLevels": [
+        {
+            "levelIndex": 1,
+            "rows": 4,
+            "cols": 4,
+            "startPos": {
+                "x": 0,
+                "y": 0
+            },
+            "endPos": {
+                "x": 3,
+                "y": 3
+            },
+            "traps": [],
+            "keyPositions": []
+        },
+        {
+            "levelIndex": 2,
+            "rows": 4,
+            "cols": 4,
+            "startPos": {
+                "x": 0,
+                "y": 0
+            },
+            "endPos": {
+                "x": 3,
+                "y": 3
+            },
+            "traps": [
+                {
+                    "trapType": "Bomb",
+                    "positions": [
+                        {
+                            "x": 1,
+                            "y": 1
+                        }
+                    ]
+                }
+            ],
+            "keyPositions": []
+        },
+        {
+            "levelIndex": 3,
+            "rows": 4,
+            "cols": 4,
+            "startPos": {
+                "x": 0,
+                "y": 0
+            },
+            "endPos": {
+                "x": 3,
+                "y": 3
+            },
+            "traps": [
+                {
+                    "trapType": "Bomb",
+                    "positions": [
+                        {
+                            "x": 1,
+                            "y": 1
+                        },
+                        {
+                            "x": 2,
+                            "y": 2
+                        }
+                    ]
+                }
+            ],
+            "keyPositions": []
+        },
+        {
+            "levelIndex": 4,
+            "rows": 4,
+            "cols": 4,
+            "startPos": {
+                "x": 0,
+                "y": 0
+            },
+            "endPos": {
+                "x": 3,
+                "y": 3
+            },
+            "traps": [
+                {
+                    "trapType": "Bomb",
+                    "positions": [
+                        {
+                            "x": 2,
+                            "y": 1
+                        }
+                    ]
+                }
+            ],
+            "keyPositions": [
+                {
+                    "x": 1,
+                    "y": 2
+                }
+            ]
+        },
+        {
+            "levelIndex": 5,
+            "rows": 4,
+            "cols": 4,
+            "startPos": {
+                "x": 0,
+                "y": 0
+            },
+            "endPos": {
+                "x": 3,
+                "y": 3
+            },
+            "traps": [
+                {
+                    "trapType": "Bomb",
+                    "positions": [
+                        {
+                            "x": 1,
+                            "y": 2
+                        }
+                    ]
+                }
+            ],
+            "keyPositions": [
+                {
+                    "x": 2,
+                    "y": 1
+                }
+            ]
+        },
+        {
+            "levelIndex": 6,
+            "rows": 4,
+            "cols": 4,
+            "startPos": {
+                "x": 0,
+                "y": 0
+            },
+            "endPos": {
+                "x": 3,
+                "y": 3
+            },
+            "traps": [
+                {
+                    "trapType": "Bomb",
+                    "positions": [
+                        {
+                            "x": 2,
+                            "y": 1
+                        },
+                        {
+                            "x": 2,
+                            "y": 2
+                        }
+                    ]
+                }
+            ],
+            "keyPositions": [
+                {
+                    "x": 1,
+                    "y": 2
+                }
+            ]
+        },
+        {
+            "levelIndex": 7,
+            "rows": 5,
+            "cols": 5,
+            "startPos": {
+                "x": 0,
+                "y": 0
+            },
+            "endPos": {
+                "x": 4,
+                "y": 4
+            },
+            "traps": [
+                {
+                    "trapType": "Bomb",
+                    "positions": [
+                        {
+                            "x": 2,
+                            "y": 2
+                        },
+                        {
+                            "x": 3,
+                            "y": 1
+                        },
+                        {
+                            "x": 4,
+                            "y": 3
+                        }
+                    ]
+                },
+                {
+                    "trapType": "Spike",
+                    "positions": [
+                        {
+                            "x": 1,
+                            "y": 2
+                        },
+                        {
+                            "x": 3,
+                            "y": 4
+                        }
+                    ]
+                }
+            ],
+            "keyPositions": [
+                {
+                    "x": 2,
+                    "y": 4
+                }
+            ]
+        },
+        {
+            "levelIndex": 8,
+            "rows": 5,
+            "cols": 5,
+            "startPos": {
+                "x": 0,
+                "y": 0
+            },
+            "endPos": {
+                "x": 4,
+                "y": 4
+            },
+            "traps": [
+                {
+                    "trapType": "Bomb",
+                    "positions": [
+                        {
+                            "x": 1,
+                            "y": 1
+                        },
+                        {
+                            "x": 2,
+                            "y": 4
+                        },
+                        {
+                            "x": 3,
+                            "y": 2
+                        },
+                        {
+                            "x": 4,
+                            "y": 0
+                        }
+                    ]
+                },
+                {
+                    "trapType": "Spike",
+                    "positions": [
+                        {
+                            "x": 2,
+                            "y": 3
+                        },
+                        {
+                            "x": 4,
+                            "y": 2
+                        }
+                    ]
+                }
+            ],
+            "keyPositions": [
+                {
+                    "x": 0,
+                    "y": 3
+                }
+            ]
+        },
+        {
+            "levelIndex": 9,
+            "rows": 5,
+            "cols": 5,
+            "startPos": {
+                "x": 0,
+                "y": 0
+            },
+            "endPos": {
+                "x": 4,
+                "y": 4
+            },
+            "traps": [
+                {
+                    "trapType": "Bomb",
+                    "positions": [
+                        {
+                            "x": 0,
+                            "y": 4
+                        },
+                        {
+                            "x": 2,
+                            "y": 2
+                        },
+                        {
+                            "x": 4,
+                            "y": 1
+                        }
+                    ]
+                },
+                {
+                    "trapType": "Spike",
+                    "positions": [
+                        {
+                            "x": 1,
+                            "y": 3
+                        },
+                        {
+                            "x": 3,
+                            "y": 3
+                        }
+                    ]
+                }
+            ],
+            "keyPositions": [
+                {
+                    "x": 0,
+                    "y": 3
+                },
+                {
+                    "x": 2,
+                    "y": 3
+                }
+            ]
+        },
+        {
+            "levelIndex": 10,
+            "rows": 6,
+            "cols": 6,
+            "startPos": {
+                "x": 0,
+                "y": 0
+            },
+            "endPos": {
+                "x": 5,
+                "y": 5
+            },
+            "traps": [
+                {
+                    "trapType": "Bomb",
+                    "positions": [
+                        {
+                            "x": 1,
+                            "y": 5
+                        },
+                        {
+                            "x": 2,
+                            "y": 2
+                        },
+                        {
+                            "x": 3,
+                            "y": 0
+                        },
+                        {
+                            "x": 4,
+                            "y": 2
+                        },
+                        {
+                            "x": 5,
+                            "y": 3
+                        }
+                    ]
+                },
+                {
+                    "trapType": "Spike",
+                    "positions": [
+                        {
+                            "x": 0,
+                            "y": 4
+                        },
+                        {
+                            "x": 2,
+                            "y": 3
+                        },
+                        {
+                            "x": 3,
+                            "y": 5
+                        },
+                        {
+                            "x": 4,
+                            "y": 1
+                        }
+                    ]
+                }
+            ],
+            "keyPositions": [
+                {
+                    "x": 0,
+                    "y": 5
+                },
+                {
+                    "x": 5,
+                    "y": 2
+                }
+            ]
+        },
+        {
+            "levelIndex": 11,
+            "rows": 5,
+            "cols": 5,
+            "startPos": {
+                "x": 0,
+                "y": 0
+            },
+            "endPos": {
+                "x": 4,
+                "y": 4
+            },
+            "traps": [
+                {
+                    "trapType": "Bomb",
+                    "positions": [
+                        {
+                            "x": 1,
+                            "y": 1
+                        },
+                        {
+                            "x": 2,
+                            "y": 3
+                        }
+                    ]
+                },
+                {
+                    "trapType": "Tesla",
+                    "positions": [
+                        {
+                            "x": 0,
+                            "y": 2
+                        }
+                    ]
+                },
+                {
+                    "trapType": "Spike",
+                    "positions": [
+                        {
+                            "x": 3,
+                            "y": 1
+                        }
+                    ]
+                }
+            ],
+            "keyPositions": [
+                {
+                    "x": 1,
+                    "y": 3
+                }
+            ]
+        }
+    ],
+    "proceduralLevels": [
+        {
+            "levelIndexStart": 4,
+            "levelIndexEnd": 10,
+            "rows": 5,
+            "cols": 5,
+            "minBombCount": 3,
+            "maxBombCount": 3,
+            "keyCount": 2,
+            "useSeed": true,
+            "seedBase": 12345,
+            "traps": [
+                {
+                    "trapType": "Bomb",
+                    "minCount": 2,
+                    "maxCount": 3
+                },
+                {
+                    "trapType": "Tesla",
+                    "minCount": 1,
+                    "maxCount": 1
+                }
+            ]
+        },
+        {
+            "levelIndexStart": 12,
+            "levelIndexEnd": 20,
+            "rows": 5,
+            "cols": 5,
+            "keyCount": 3,
+            "useSeed": true,
+            "seedBase": 98765,
+            "traps": [
+                {
+                    "trapType": "Bomb",
+                    "minCount": 2,
+                    "maxCount": 3
+                },
+                {
+                    "trapType": "Tesla",
+                    "minCount": 1,
+                    "maxCount": 2
+                },
+                {
+                    "trapType": "Spike",
+                    "minCount": 1,
+                    "maxCount": 2
+                }
+            ]
+        },
+        {
+            "levelIndexStart": 21,
+            "levelIndexEnd": 30,
+            "rows": 6,
+            "cols": 5,
+            "keyCount": 3,
+            "useSeed": true,
+            "seedBase": 98765,
+            "traps": [
+                {
+                    "trapType": "Bomb",
+                    "minCount": 2,
+                    "maxCount": 3
+                }
+            ]
+        },
+        {
+            "levelIndexStart": 31,
+            "levelIndexEnd": 40,
+            "rows": 6,
+            "cols": 5,
+            "keyCount": 4,
+            "useSeed": true,
+            "seedBase": 98765,
+            "traps": [
+                {
+                    "trapType": "Bomb",
+                    "minCount": 2,
+                    "maxCount": 3
+                }
+            ]
+        },
+        {
+            "levelIndexStart": 41,
+            "levelIndexEnd": 50,
+            "rows": 7,
+            "cols": 5,
+            "keyCount": 4,
+            "useSeed": true,
+            "seedBase": 98765,
+            "traps": [
+                {
+                    "trapType": "Bomb",
+                    "minCount": 2,
+                    "maxCount": 3
+                }
+            ]
+        },
+        {
+            "levelIndexStart": 51,
+            "levelIndexEnd": 60,
+            "rows": 8,
+            "cols": 5,
+            "keyCount": 3,
+            "useSeed": true,
+            "seedBase": 98765,
+            "traps": [
+                {
+                    "trapType": "Bomb",
+                    "minCount": 2,
+                    "maxCount": 2
+                },
+                {
+                    "trapType": "Laser",
+                    "minCount": 1,
+                    "maxCount": 1
+                }
+            ]
+        }
+    ]
+}
